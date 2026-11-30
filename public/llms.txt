@@ -25,7 +25,7 @@
 
 ## Portfolio (side projects)
 
-- Linguina (in progress): phone-first app for learning Italian and German in 15 minutes a day, built on learning science (guess-first pretests, FSRS spaced repetition, confidence ratings). https://linguaapp.vercel.app
+- Linguina: phone-first app for learning Italian and German in 15 minutes a day, built on learning science (guess-first pretests, FSRS spaced repetition, confidence ratings). https://linguaapp.vercel.app
 - Empanadas Bochas: online shop for a homemade Argentine empanada business in NYC (Next.js, Square, Resend). https://empanadasbochas.com
 - gabrielacaballero.com: this site, a static Next.js rebuild readable by search engines and AI assistants.
 - Reformas Montero: website for a home renovation business in Barcelona.

@@ -23,7 +23,7 @@ export const PROJECTS: Project[] = [
     id: "linguina",
     name: "Linguina",
     year: "2026",
-    status: "In progress",
+    status: "Live",
     tagline: "Learn Italian and German in 15 minutes a day, built on how the brain actually learns.",
     description:
       "A phone-first language app designed around learning science instead of streaks: Dehaene's four pillars of learning and Nation's four strands. No hearts, no guilt — just short, focused sessions that stick.",
@@ -33,7 +33,7 @@ export const PROJECTS: Project[] = [
       "Tolerant answer checking (accents, typos, missing articles), audio, and AI-assisted exercises.",
     ],
     stack: ["Next.js", "TypeScript", "Supabase", "Claude API", "Vercel"],
-    image: { src: "/projects/linguina.webp", alt: "Linguina's Today screen", fit: "contain" },
+    image: { src: "/projects/linguina.webp", alt: "Three Linguina screens: picking a daily goal, the welcome screen, and a correct answer" },
     links: [
       { label: "Try it", url: "https://linguaapp.vercel.app" },
       { label: "Code", url: `${GITHUB}/linguaapp` },
@@ -53,7 +53,7 @@ export const PROJECTS: Project[] = [
       "Written as a PRD first, then built collaboratively on GitHub instead of a no-code builder.",
     ],
     stack: ["Next.js", "Tailwind CSS", "Square API", "Resend", "Vercel"],
-    image: { src: "/projects/empanadas-bochas.webp", alt: "Alfajores from Empanadas Bochas" },
+    image: { src: "/projects/empanadas-bochas.webp", alt: "Empanadas Bochas home page: a box of empanadas under the headline 'Empanadas made the way abuela taught us'" },
     links: [
       { label: "Visit", url: "https://empanadasbochas.com" },
       { label: "Code", url: `${GITHUB}/empanadas-bochas-website` },
