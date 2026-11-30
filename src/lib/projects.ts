@@ -35,7 +35,7 @@ export const PROJECTS: Project[] = [
     stack: ["Next.js", "TypeScript", "Supabase", "Claude API", "Vercel"],
     image: { src: "/projects/linguina.webp", alt: "Three Linguina screens: picking a daily goal, the welcome screen, and a correct answer" },
     links: [
-      { label: "Try it", url: "https://linguaapp.vercel.app" },
+      { label: "Try it", url: "https://linguina.app" },
       { label: "Code", url: `${GITHUB}/linguaapp` },
     ],
   },
@@ -90,7 +90,10 @@ export const PROJECTS: Project[] = [
     ],
     stack: ["HTML", "CSS", "JavaScript"],
     image: { src: "/projects/reformas-montero.webp", alt: "Before and after of a building facade renovation" },
-    links: [{ label: "Code", url: `${GITHUB}/reparaciones-montero-website` }],
+    links: [
+      { label: "Visit", url: "https://www.reformasmonterobcn.com/" },
+      { label: "Code", url: `${GITHUB}/reparaciones-montero-website` },
+    ],
   },
   {
     id: "ai-recap",
