@@ -40,5 +40,6 @@ export const FEEDBACK_FORM_URL =
 export const NAV_LINKS = [
   { href: "/", label: "About" },
   { href: "/experience", label: "Experience" },
+  { href: "/portfolio", label: "Portfolio" },
   { href: "/contact", label: "Contact" },
 ];
