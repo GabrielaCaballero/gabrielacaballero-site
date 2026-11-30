@@ -23,10 +23,20 @@
 
 - Girls Who Code lead instructor and mentor (2018–present); Google APM interviewer and mentor; NYU Design for America.
 
+## Portfolio (side projects)
+
+- Linguina (in progress): phone-first app for learning Italian and German in 15 minutes a day, built on learning science (guess-first pretests, FSRS spaced repetition, confidence ratings). https://linguaapp.vercel.app
+- Empanadas Bochas: online shop for a homemade Argentine empanada business in NYC (Next.js, Square, Resend). https://empanadasbochas.com
+- gabrielacaballero.com: this site, a static Next.js rebuild readable by search engines and AI assistants.
+- Reformas Montero: website for a home renovation business in Barcelona.
+- AI Evening Recap: a personal Claude agent that turns newsletters and news into a daily plain-English email.
+- A private rental and accounting system for a family real-estate business in Argentina.
+
 ## Pages
 
 - [About](https://gabrielacaballero.com/): who she is, what drives her, what she's doing now, interviews and talks.
 - [Experience](https://gabrielacaballero.com/experience/): roles by team, education, awards, community.
+- [Portfolio](https://gabrielacaballero.com/portfolio/): side projects and what they're built with.
 - [CV (PDF)](https://gabrielacaballero.com/Gabriela_Caballero_CV.pdf)
 - [Contact](https://gabrielacaballero.com/contact/): social channels and anonymous feedback form.
 

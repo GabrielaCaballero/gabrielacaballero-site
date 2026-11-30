@@ -4,6 +4,7 @@ import LatentGame from "@/components/LatentGame";
 import Particles from "@/components/Particles";
 import { DRIVERS, NOW } from "@/lib/about";
 import { MEDIA } from "@/lib/media";
+import { PROJECTS } from "@/lib/projects";
 import { CV_PATH, JOB_TITLE, SOCIALS, TAGLINE } from "@/lib/site";
 
 const substack = SOCIALS.find((s) => s.label === "Substack")!.url;
@@ -90,6 +91,22 @@ export default function AboutPage() {
               <p className="leading-relaxed text-muted-foreground">{d.body}</p>
             </div>
           ))}
+        </div>
+
+        {/* Portfolio teaser */}
+        <div className="mb-24 flex flex-col items-start justify-between gap-6 rounded-3xl border border-primary/30 bg-primary/5 p-7 md:flex-row md:items-center">
+          <div>
+            <h2 className="font-display text-2xl font-bold uppercase tracking-wide">Things I&apos;ve built</h2>
+            <p className="mt-2 max-w-2xl text-muted-foreground">
+              {PROJECTS.slice(0, 4).map((p) => p.name).join(" · ")} — and a few AI agents that run my evenings.
+            </p>
+          </div>
+          <Link
+            href="/portfolio"
+            className="shrink-0 rounded-2xl bg-primary px-7 py-4 text-xs font-black uppercase tracking-widest text-primary-foreground transition hover:brightness-95"
+          >
+            See my portfolio →
+          </Link>
         </div>
 
         {/* Now + As seen in */}
