@@ -2,43 +2,65 @@
 
 > Technical AI Product Manager at Google, based in Zurich, Switzerland. Works on Context & Retrieval in Google AI Foundations: the retrieval and context systems that help Google's AI products find and ground answers in the right information.
 
-"I make AI useful and understandable — building the retrieval systems that ground it, and telling the stories that help everyone benefit from it, not just the most technical."
+"Education took me from Argentina to Google's AI team. Now I build the AI that has to get things right, so it can do the same for everyone."
 
 5+ years at Google turning messy, unstructured data (video, images, spreadsheets and search indices) into products people use. Engineer from Argentina, Fulbright Scholar, and mentor to women and Latinas in tech.
+
+Her job, in every team so far: figure out the messy problem, explain it so everyone agrees, then ship.
+
+## Path
+
+Grew up in Argentina; studied systems engineering (Bicentennial Scholarship); first job at Globant for Disney Parks, where she became the engineering team lead; Fulbright scholarship (1 of 10 from 500) to NYU in New York; then Google (Maps in New York, Sheets in London, YouTube and AI in Zurich). Believes education is freedom and wants AI to help everyone learn.
+
+## What drives her
+
+- Ground AI in what's true: retrieval, evaluation, and turning messy data into something a model and a person can trust.
+- AI for everyone, not just experts: education is freedom.
+- Trust is a product feature: an AI answer is only as good as what it's grounded in and how you know it's right.
+
+## Now
+
+- Building: retrieval and context for AI at Google, in Zurich, and Linguina on the side.
+- Learning: how people learn (Dehaene's learning science), applied to AI and to Linguina.
+- Writing: on Substack, about AI, product and expat life.
+- Mentoring: aspiring PMs, women in tech, and high school girls with Girls Who Code.
+- On her shelf: How We Learn (Stanislas Dehaene), The Book of Why (Judea Pearl).
 
 ## Experience
 
 - Google, AI Foundations · Context & Retrieval — Product Manager, Zurich (Oct 2026–present).
-- Google, YouTube Shopping — Product Manager, Zurich (Mar 2024–Oct 2026): Gemini-powered shopping assistant in YouTube's "Ask" feature; video understanding and product detection with Google DeepMind (+13% shoppable corpus); Gemini auto-timestamps; shopping on Connected TV; mobile product overlays.
-- Google Sheets (Workspace) — Product Manager, London (Jul 2022–Mar 2024): co-led Tables in Google Sheets; Conditional Notifications.
+- Google, YouTube Shopping — Product Manager, Zurich (Mar 2024–Oct 2026): redesigned ground-truth evaluations to score what's said and what's shown together, and used them to decide what shipped; Gemini-powered shopping assistant in YouTube's "Ask" feature; video understanding and product detection with Google DeepMind (+13% shoppable corpus); Gemini auto-timestamps; shopping on Connected TV; mobile product overlays.
+- Google Sheets (Workspace) — Product Manager, London (Jul 2022–Mar 2024): co-led Tables in Google Sheets, shifting Sheets from loose cells to structured objects; Conditional Notifications.
 - Google Maps — Associate Product Manager, New York (Jun 2021–Jul 2022): visual search from imagery; service-menu photos; India Language Picker (+12% regional monthly users). APM intern on Google Docs (2020).
-- Earlier: NYU Furman Center data researcher (2021); Technical Lead at Globant for Disney Parks (2018–2019); Intel McAfee developer intern (2016–2017).
+- NYU Furman Center — Data Researcher, New York (2021): automated housing-data pipelines for the State of New York City's Housing & Neighborhoods report.
+- Earlier, in Córdoba: Technical Lead at Globant for Disney Parks (2018–2019); Software Developer Intern at Intel McAfee (2016–2017), building an IoT monitoring platform used by 5+ teams.
 
 ## Education and awards
 
 - MS in Management of Technology and Innovation, New York University — Fulbright Scholar (1 of 10 from 500 candidates); NYU Research Innovation Award.
 - BS in Systems Engineering, Universidad Tecnológica Nacional (UTN-FRC), Córdoba, Argentina — Bicentennial Scholarship.
+- Oxford ML: GenAI & Representation Learning.
 
 ## Community
 
-- Girls Who Code lead instructor and mentor (2018–present); Google APM interviewer and mentor; NYU Design for America.
+- Girls Who Code lead instructor and mentor for high school girls (2018–present).
+- Google: PM interviewer, APM buddy and intern mentor, APM program diversity and inclusion initiatives, women PM site lead in Zurich. Promoted twice across four teams.
+- NYU capstone project mentor; jury member for the Systems Engineering final projects at UTN Córdoba (2025); NYU Design for America.
 
-## Portfolio (side projects)
+## Portfolio (side projects, built with Claude end to end: prompts, evals, and shipping to real users)
 
-- Linguina: phone-first app for learning Italian and German in 15 minutes a day, built on learning science (guess-first pretests, FSRS spaced repetition, confidence ratings). https://linguina.app
-- Empanadas Bochas: online shop for a homemade Argentine empanada business in NYC (Next.js, Square, Resend). https://empanadasbochas.com
-- gabrielacaballero.com: this site, a static Next.js rebuild readable by search engines and AI assistants.
-- Reformas Montero: website for a home renovation business in Barcelona. https://www.reformasmonterobcn.com/
+- Linguina: phone-first app for learning Italian and German in 15 minutes a day, built on learning science (guess-first pretests, FSRS spaced repetition, confidence ratings). A rules-based checker grades every answer first; Claude is a guardrailed second opinion that can raise a grade by one step at most. A one-command eval scoreboard (300+ hand-labelled answer-checking cases plus end-to-end user journeys) gates quality. https://linguina.app
 - AI Evening Recap: a personal Claude agent that turns newsletters and news into a daily plain-English email.
-- A private rental and accounting system for a family real-estate business in Argentina.
+- gabrielacaballero.com: this site, a static Next.js rebuild readable by AI assistants (this llms.txt, schema.org structured data) and search engines.
+- Also built: Empanadas Bochas, an online shop for a homemade Argentine empanada business in NYC (https://empanadasbochas.com); Reformas Montero, a website for a home renovation business in Barcelona (https://www.reformasmonterobcn.com/); a private rental and accounting system for a family real-estate business in Argentina.
 
 ## Pages
 
-- [About](https://gabrielacaballero.com/): who she is, what drives her, what she's doing now, interviews and talks.
+- [About](https://gabrielacaballero.com/): who she is, what drives her, what she's doing now, and talks.
 - [Experience](https://gabrielacaballero.com/experience/): roles by team, education, awards, community.
 - [Portfolio](https://gabrielacaballero.com/portfolio/): side projects and what they're built with.
 - [CV (PDF)](https://gabrielacaballero.com/Gabriela_Caballero_CV.pdf)
-- [Contact](https://gabrielacaballero.com/contact/): social channels and anonymous feedback form.
+- [Contact](https://gabrielacaballero.com/contact/): email (fastest), LinkedIn, other channels and an anonymous feedback form.
 
 ## Elsewhere
 

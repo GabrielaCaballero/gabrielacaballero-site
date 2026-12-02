@@ -91,10 +91,28 @@ body {
   animation: drift 8s ease-in-out infinite;
 }
 
+/* Hero portrait: black-and-white that lights up on hover with a mouse. Phones
+   can't hover, so there it fades into color by itself shortly after load. */
+@keyframes colorize {
+  from {
+    filter: grayscale(1);
+  }
+  to {
+    filter: grayscale(0);
+  }
+}
+
+@media (hover: none) {
+  .portrait-reveal {
+    animation: colorize 1.4s ease 0.8s both;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .rise,
   .glow,
-  .particle {
+  .particle,
+  .portrait-reveal {
     animation: none;
   }
   html {
