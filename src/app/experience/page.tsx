@@ -162,6 +162,15 @@ function SectionTitle({ children }: { children: React.ReactNode }) {
   );
 }
 
+// Each postcard photo gets a playful shape: a star, a postage stamp, and a
+// flower, each slightly tilted. Star and flower are SVG masks on a square crop
+// (see globals.css); the stamp keeps the photo's natural shape.
+const PHOTO_SHAPES = [
+  "shape-star -rotate-6",
+  "rotate-2 bg-[#fdf6ee] p-1.5 outline-2 outline-dashed outline-offset-[-5px] outline-primary/60 shadow-lg",
+  "shape-flower rotate-3",
+];
+
 // The personal side of each move, styled as a postcard with a stamp.
 function Postcard({ city }: { city: City }) {
   return (
@@ -177,15 +186,17 @@ function Postcard({ city }: { city: City }) {
         <p className="mt-1 text-sm italic text-muted-foreground">{city.personal}</p>
       </div>
       <div className="mt-3 flex shrink-0 gap-2 overflow-x-auto md:mt-0">
-        {city.photos.map((photo) => (
+        {city.photos.map((photo, i) => (
           <Image
             key={photo.src}
             src={photo.src}
             alt={photo.alt}
-            width={96}
-            height={64}
+            width={photo.width}
+            height={photo.height}
             loading="lazy"
-            className="h-16 w-24 shrink-0 rounded-lg border border-border object-cover"
+            // Natural aspect ratio (fixed height, auto width) so portrait
+            // photos are never cropped.
+            className={`h-20 w-auto shrink-0 transition duration-300 hover:z-10 hover:scale-110 hover:rotate-0 md:h-28 ${PHOTO_SHAPES[i % PHOTO_SHAPES.length]}`}
           />
         ))}
       </div>
