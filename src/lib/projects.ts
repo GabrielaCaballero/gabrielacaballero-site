@@ -43,6 +43,26 @@ export const PROJECTS: Project[] = [
     ],
   },
   {
+    id: "empanadas-bochas",
+    name: "Empanadas Bochas",
+    year: "2026",
+    status: "Live",
+    tagline: "Online shop for a homemade Argentine empanada business in New York.",
+    description:
+      "Took a small business that only lived on Instagram to a real storefront: browse the menu, see this week's pop-ups at NYC breweries, and order without the owner touching code.",
+    highlights: [
+      "Menu and checkout powered by the business's existing Square catalog and payments.",
+      "Delivery requests and order emails, with a free-delivery nudge right after the ZIP code.",
+      "Written as a PRD first, then built collaboratively on GitHub instead of a no-code builder.",
+    ],
+    stack: ["Next.js", "Tailwind CSS", "Square API", "Resend", "Vercel"],
+    image: { src: "/projects/empanadas-bochas.webp", alt: "Empanadas Bochas home page: a box of empanadas under the headline 'Empanadas made the way abuela taught us'" },
+    links: [
+      { label: "Visit", url: "https://empanadasbochas.com" },
+      { label: "Code", url: `${GITHUB}/empanadas-bochas-website` },
+    ],
+  },
+  {
     id: "ai-recap",
     name: "AI Evening Recap",
     year: "2026",
@@ -75,27 +95,6 @@ export const PROJECTS: Project[] = [
     stack: ["Next.js", "Tailwind CSS", "Vercel"],
     image: { src: "/projects/gabrielacaballero.webp", alt: "Home page of gabrielacaballero.com", fit: "contain" },
     links: [{ label: "Code", url: `${GITHUB}/gabrielacaballero-site` }],
-  },
-  {
-    id: "empanadas-bochas",
-    name: "Empanadas Bochas",
-    year: "2026",
-    status: "Live",
-    tagline: "Online shop for a homemade Argentine empanada business in New York.",
-    description:
-      "Took a small business that only lived on Instagram to a real storefront: browse the menu, see this week's pop-ups at NYC breweries, and order without the owner touching code.",
-    highlights: [
-      "Menu and checkout powered by the business's existing Square catalog and payments.",
-      "Delivery requests and order emails, with a free-delivery nudge right after the ZIP code.",
-      "Written as a PRD first, then built collaboratively on GitHub instead of a no-code builder.",
-    ],
-    stack: ["Next.js", "Tailwind CSS", "Square API", "Resend", "Vercel"],
-    image: { src: "/projects/empanadas-bochas.webp", alt: "Empanadas Bochas home page: a box of empanadas under the headline 'Empanadas made the way abuela taught us'" },
-    secondary: true,
-    links: [
-      { label: "Visit", url: "https://empanadasbochas.com" },
-      { label: "Code", url: `${GITHUB}/empanadas-bochas-website` },
-    ],
   },
   {
     id: "reformas-montero",
