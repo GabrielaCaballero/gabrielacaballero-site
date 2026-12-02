@@ -14,7 +14,7 @@ export type City = {
   name: string;
   years: string;
   personal: string;
-  photos: { src: string; alt: string }[];
+  photos: { src: string; alt: string; width: number; height: number }[];
 };
 
 export const CITIES: Record<CityId, City> = {
@@ -25,9 +25,9 @@ export const CITIES: Record<CityId, City> = {
     personal:
       "Living in Zurich has made me appreciate nature more — I actually take pictures of cows and flowers now. Running by the lake, hiking in the mountains, swimming in summer, and plenty of local cheese and chocolate.",
     photos: [
-      { src: "/photos/zurich-hiking.webp", alt: "Hiking in the Swiss mountains" },
-      { src: "/photos/zurich-cows.webp", alt: "Swiss cows in an alpine meadow" },
-      { src: "/photos/zurich-team.webp", alt: "With the team in Zurich" },
+      { src: "/photos/zurich-hiking.webp", alt: "Hiking in the Swiss mountains", width: 800, height: 1067 },
+      { src: "/photos/zurich-cows.webp", alt: "Swiss cows in an alpine meadow", width: 800, height: 1064 },
+      { src: "/photos/zurich-team.webp", alt: "With the team in Zurich", width: 800, height: 1063 },
     ],
   },
   london: {
@@ -37,9 +37,9 @@ export const CITIES: Record<CityId, City> = {
     personal:
       "As a Harry Potter fan, I fell in love with London — West End shows, running through the parks, \"smelly pubs\" with excellent beer, and the heavenly cream on scones at tea time.",
     photos: [
-      { src: "/photos/london-bigben.webp", alt: "Big Ben, London" },
-      { src: "/photos/london-pub.webp", alt: "A London pub" },
-      { src: "/photos/london-hogwarts.webp", alt: "Harry Potter studio tour" },
+      { src: "/photos/london-bigben.webp", alt: "Big Ben, London", width: 600, height: 750 },
+      { src: "/photos/london-pub.webp", alt: "A London pub", width: 800, height: 1067 },
+      { src: "/photos/london-hogwarts.webp", alt: "Harry Potter studio tour", width: 800, height: 1067 },
     ],
   },
   nyc: {
@@ -49,9 +49,9 @@ export const CITIES: Record<CityId, City> = {
     personal:
       "New York first felt as tough as a stale dollar slice. Then it became home.",
     photos: [
-      { src: "/photos/nyc-graduation.webp", alt: "NYU graduation" },
-      { src: "/photos/nyc-grandcanyon.webp", alt: "Grand Canyon trip" },
-      { src: "/photos/nyc-family-graduation.webp", alt: "Graduation with family" },
+      { src: "/photos/nyc-graduation.webp", alt: "NYU graduation", width: 800, height: 1067 },
+      { src: "/photos/nyc-grandcanyon.webp", alt: "Grand Canyon trip", width: 800, height: 600 },
+      { src: "/photos/nyc-family-graduation.webp", alt: "Graduation with family", width: 800, height: 999 },
     ],
   },
   cordoba: {
@@ -61,9 +61,9 @@ export const CITIES: Record<CityId, City> = {
     personal:
       "Dressed as the Android mascot for my engineering graduation. Summers meant river trips with friends.",
     photos: [
-      { src: "/photos/cordoba-university.webp", alt: "UTN Córdoba" },
-      { src: "/photos/cordoba-graduation.webp", alt: "Engineering graduation" },
-      { src: "/photos/cordoba-mcafee.webp", alt: "At Intel McAfee" },
+      { src: "/photos/cordoba-university.webp", alt: "UTN Córdoba", width: 800, height: 600 },
+      { src: "/photos/cordoba-graduation.webp", alt: "Engineering graduation", width: 800, height: 600 },
+      { src: "/photos/cordoba-mcafee.webp", alt: "At Intel McAfee", width: 800, height: 1067 },
     ],
   },
 };
