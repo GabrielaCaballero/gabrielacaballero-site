@@ -3,7 +3,7 @@ import Link from "next/link";
 import LatentGame from "@/components/LatentGame";
 import Particles from "@/components/Particles";
 import { BOOKSHELF, DRIVERS, NOW, RED_THREAD, STORY } from "@/lib/about";
-import { FEATURED_MEDIA } from "@/lib/media";
+import { MEDIA } from "@/lib/media";
 import { PROJECTS } from "@/lib/projects";
 import { CV_PATH, JOB_TITLE, SOCIALS, TAGLINE } from "@/lib/site";
 
@@ -104,7 +104,7 @@ export default function AboutPage() {
           <div>
             <h2 className="font-display text-2xl font-bold uppercase tracking-wide">Things I&apos;ve built</h2>
             <p className="mt-2 max-w-2xl text-muted-foreground">
-              {PROJECTS.slice(0, 3).map((p) => p.name).join(" · ")} — plus websites for small businesses.
+              {PROJECTS.slice(0, 4).map((p) => p.name).join(" · ")} — and more.
             </p>
           </div>
           <Link
@@ -153,7 +153,7 @@ export default function AboutPage() {
           <div id="media" className="scroll-mt-28 lg:col-span-3">
             <SectionTitle>Talks</SectionTitle>
             <ul className="space-y-3">
-              {FEATURED_MEDIA.map((m) => (
+              {MEDIA.map((m) => (
                 <li key={m.url}>
                   <a
                     href={m.url}

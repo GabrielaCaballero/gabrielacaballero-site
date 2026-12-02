@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import CopyEmail from "@/components/CopyEmail";
+import SocialIcon from "@/components/SocialIcon";
 import { FEEDBACK_FORM_URL, SOCIALS, type Social } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -7,13 +8,6 @@ export const metadata: Metadata = {
   description:
     "Reach Gabriela Caballero by email or LinkedIn, follow her on Substack, YouTube or Instagram, or share anonymous feedback.",
   alternates: { canonical: "/contact/" },
-};
-
-const ICONS: Record<string, string> = {
-  LinkedIn: "in",
-  Substack: "✎",
-  YouTube: "▶",
-  Instagram: "◎",
 };
 
 const primaryTile =
@@ -31,9 +25,12 @@ export default function ContactPage() {
         <header className="rise mb-6 text-center">
           <div
             aria-hidden
-            className="mx-auto mb-8 flex h-20 w-20 items-center justify-center rounded-2xl bg-gradient-to-br from-primary to-primary-strong text-3xl shadow-lg shadow-primary/30"
+            className="mx-auto mb-8 flex h-20 w-20 items-center justify-center rounded-2xl bg-gradient-to-br from-primary to-primary-strong text-primary-foreground shadow-lg shadow-primary/30"
           >
-            ✈
+            <svg viewBox="0 0 24 24" className="h-9 w-9" fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round">
+              <path d="M22 2 11 13" />
+              <path d="M22 2 15 22l-4-9-9-4 20-7Z" />
+            </svg>
           </div>
           <h1 className="mb-6 font-display text-6xl font-bold tracking-tight md:text-8xl">CONNECT.</h1>
           <p className="text-lg text-muted-foreground">The fastest way to reach me is email.</p>
@@ -78,8 +75,8 @@ export default function ContactPage() {
 function SocialLink({ social: s, className }: { social: Social; className: string }) {
   return (
     <a href={s.url} target="_blank" rel="noopener noreferrer me" className={`block ${className}`}>
-      <span aria-hidden className="mb-3 block text-2xl font-bold text-primary">
-        {ICONS[s.label]}
+      <span className="mb-3 flex justify-center text-primary">
+        <SocialIcon name={s.label} />
       </span>
       <span className="text-[11px] font-bold uppercase tracking-widest text-muted-foreground">{s.label}</span>
     </a>

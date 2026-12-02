@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import PostcardPhoto from "@/components/PostcardPhoto";
 import { AWARDS, CITIES, COMMUNITY, EDUCATION, ROLES, type City, type CityId } from "@/lib/experience";
 import { CV_PATH } from "@/lib/site";
 
@@ -176,7 +176,7 @@ function Postcard({ city }: { city: City }) {
   return (
     <aside
       aria-label={`Life in ${city.name}`}
-      className="relative rotate-[-0.4deg] rounded-2xl border border-dashed border-primary/40 bg-primary/5 px-4 py-3 md:flex md:items-center md:gap-5"
+      className="relative rotate-[-0.4deg] hover:z-10 rounded-2xl border border-dashed border-primary/40 bg-primary/5 px-4 py-3 md:flex md:items-center md:gap-5"
     >
       <div className="min-w-0 flex-1">
         <p className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.2em] text-primary">
@@ -185,19 +185,9 @@ function Postcard({ city }: { city: City }) {
         </p>
         <p className="mt-1 text-sm italic text-muted-foreground">{city.personal}</p>
       </div>
-      <div className="mt-3 flex shrink-0 gap-2 overflow-x-auto md:mt-0">
+      <div className="mt-3 flex shrink-0 gap-2 md:mt-0">
         {city.photos.map((photo, i) => (
-          <Image
-            key={photo.src}
-            src={photo.src}
-            alt={photo.alt}
-            width={photo.width}
-            height={photo.height}
-            loading="lazy"
-            // Natural aspect ratio (fixed height, auto width) so portrait
-            // photos are never cropped.
-            className={`h-20 w-auto shrink-0 transition duration-300 hover:z-10 hover:scale-110 hover:rotate-0 md:h-28 ${PHOTO_SHAPES[i % PHOTO_SHAPES.length]}`}
-          />
+          <PostcardPhoto key={photo.src} photo={photo} shapeClass={PHOTO_SHAPES[i % PHOTO_SHAPES.length]} />
         ))}
       </div>
     </aside>

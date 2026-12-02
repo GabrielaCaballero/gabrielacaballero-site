@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import SocialIcon from "@/components/SocialIcon";
 import { EMAIL } from "@/lib/site";
 
 export default function CopyEmail({ className }: { className?: string }) {
@@ -19,7 +20,9 @@ export default function CopyEmail({ className }: { className?: string }) {
 
   return (
     <button type="button" onClick={copy} className={className} aria-live="polite">
-      <span aria-hidden className="mb-3 block text-2xl text-primary">✉</span>
+      <span className="mb-3 flex justify-center text-primary">
+        <SocialIcon name="Email" />
+      </span>
       <span className="text-[11px] font-bold uppercase tracking-widest text-muted-foreground">
         {copied ? "Copied!" : "Copy email"}
       </span>

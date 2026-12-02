@@ -33,7 +33,7 @@ Grew up in Argentina; studied systems engineering (Bicentennial Scholarship); fi
 - Google Sheets (Workspace) — Product Manager, London (Jul 2022–Mar 2024): co-led Tables in Google Sheets, shifting Sheets from loose cells to structured objects; Conditional Notifications.
 - Google Maps — Associate Product Manager, New York (Jun 2021–Jul 2022): visual search from imagery; service-menu photos; India Language Picker (+12% regional monthly users). APM intern on Google Docs (2020).
 - NYU Furman Center — Data Researcher, New York (2021): automated housing-data pipelines for the State of New York City's Housing & Neighborhoods report.
-- Earlier, in Córdoba: Technical Lead at Globant for Disney Parks (2018–2019); Software Developer Intern at Intel McAfee (2016–2017), building an IoT monitoring platform used by 5+ teams.
+- Earlier, in Córdoba: Technical Lead at Globant for Disney Parks; part-time Software Developer Intern at Intel McAfee, building an IoT monitoring platform used by 5+ teams.
 
 ## Education and awards
 
@@ -43,16 +43,17 @@ Grew up in Argentina; studied systems engineering (Bicentennial Scholarship); fi
 
 ## Community
 
-- Girls Who Code lead instructor and mentor for high school girls (2018–present).
+- Girls Who Code lead instructor and mentor for high school girls.
 - Google: PM interviewer, APM buddy and intern mentor, APM program diversity and inclusion initiatives, women PM site lead in Zurich. Promoted twice across four teams.
 - NYU capstone project mentor; jury member for the Systems Engineering final projects at UTN Córdoba (2025); NYU Design for America.
 
 ## Portfolio (side projects, built with Claude end to end: prompts, evals, and shipping to real users)
 
 - Linguina: phone-first app for learning Italian and German in 15 minutes a day, built on learning science (guess-first pretests, FSRS spaced repetition, confidence ratings). A rules-based checker grades every answer first; Claude is a guardrailed second opinion that can raise a grade by one step at most. A one-command eval scoreboard (300+ hand-labelled answer-checking cases plus end-to-end user journeys) gates quality. https://linguina.app
+- Empanadas Bochas: online shop for a homemade Argentine empanada business in NYC, with Square checkout and delivery requests. https://empanadasbochas.com
 - AI Evening Recap: a personal Claude agent that turns newsletters and news into a daily plain-English email.
 - gabrielacaballero.com: this site, a static Next.js rebuild readable by AI assistants (this llms.txt, schema.org structured data) and search engines.
-- Also built: Empanadas Bochas, an online shop for a homemade Argentine empanada business in NYC (https://empanadasbochas.com); Reformas Montero, a website for a home renovation business in Barcelona (https://www.reformasmonterobcn.com/); a private rental and accounting system for a family real-estate business in Argentina.
+- Also built: Reformas Montero, a website for a home renovation business in Barcelona (https://www.reformasmonterobcn.com/); a private rental and accounting system for a family real-estate business in Argentina.
 
 ## Pages
 

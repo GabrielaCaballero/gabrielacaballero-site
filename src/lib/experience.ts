@@ -208,12 +208,12 @@ export const ROLES: Role[] = [
     city: "cordoba",
     org: "Globant · Intel",
     team: "Software engineering",
-    title: "Tech Lead, Software Developer Intern",
-    period: "2016 – 2019",
+    title: "Tech Lead, Software Developer Intern (part-time)",
+    period: "Before Google",
     summary: "Where I learned to build: from IoT dashboards to ticketing for Disney Parks.",
     highlights: [
-      "Globant for Disney Parks (2018–2019): Technical Lead for 6 developers shipping Java/Spring ticketing cart services.",
-      "Intel McAfee (2016–2017): built an Angular/Node.js IoT monitoring platform used by 5+ teams.",
+      "Globant for Disney Parks: Technical Lead for 6 developers shipping Java/Spring ticketing cart services.",
+      "Intel McAfee (part-time internship): built an Angular/Node.js IoT monitoring platform used by 5+ teams.",
     ],
   },
 ];
@@ -248,7 +248,7 @@ export const AWARDS = [
 ];
 
 export const COMMUNITY = [
-  "Girls Who Code — lead instructor and mentor teaching software fundamentals to high school girls (2018 – present).",
+  "Girls Who Code — lead instructor and mentor teaching software fundamentals to high school girls.",
   "Google: PM interviewer; APM buddy and intern mentor; diversity and inclusion initiatives for the APM program; women PM site lead in Zurich; coordinated the Zurich APM interns (2024).",
   "NYU — mentor for Management of Technology capstone projects.",
   "UTN Córdoba — jury member for the Systems Engineering final projects (2025).",
