@@ -47,7 +47,7 @@ export const CITIES: Record<CityId, City> = {
     name: "New York",
     years: "2019 – 2022",
     personal:
-      "New York first felt as tough as a stale dollar slice. Then it became home — and I traded skyscraper sightseeing for the real local sport: extreme rat-watching.",
+      "New York first felt as tough as a stale dollar slice. Then it became home.",
     photos: [
       { src: "/photos/nyc-graduation.webp", alt: "NYU graduation" },
       { src: "/photos/nyc-grandcanyon.webp", alt: "Grand Canyon trip" },
@@ -59,7 +59,7 @@ export const CITIES: Record<CityId, City> = {
     name: "Córdoba",
     years: "Where it started",
     personal:
-      "Dressed as the Android mascot for my engineering graduation. Summers meant river trips with friends and a good fernet.",
+      "Dressed as the Android mascot for my engineering graduation. Summers meant river trips with friends.",
     photos: [
       { src: "/photos/cordoba-university.webp", alt: "UTN Córdoba" },
       { src: "/photos/cordoba-graduation.webp", alt: "Engineering graduation" },
@@ -92,8 +92,8 @@ export const ROLES: Role[] = [
     summary:
       "Product strategy for the retrieval and context infrastructure that helps Google's AI products find the right information and ground their answers in it.",
     highlights: [
-      "Working with research and engineering on how retrieval and RAG building blocks serve AI products across Google.",
-      "Building agentic workflows that speed up product research and synthesis for PMs.",
+      "Working on the retrieval engine and data-serving infrastructure that Google's AI products are built on, with research and engineering.",
+      "Finding where this infrastructure creates the most value: turning powerful retrieval and embeddings technology into something more teams can actually adopt.",
     ],
   },
   {
@@ -106,6 +106,7 @@ export const ROLES: Role[] = [
     summary:
       "Made millions of YouTube videos shoppable with multimodal AI, and brought shopping to the living room.",
     highlights: [
+      "Redesigned ground-truth evaluations to score what's said and what's shown together, so models were judged the way people actually watch — and used them to decide what shipped.",
       "Led the strategy for a Gemini-powered shopping assistant in YouTube's \"Ask\" feature, launched on mobile and web.",
       "Partnered with Google DeepMind on video understanding and product detection, growing the shoppable video corpus by 13%.",
       "Launched Gemini auto-timestamps, matching products to the exact moment they appear (+5% offer clicks).",
@@ -120,11 +121,6 @@ export const ROLES: Role[] = [
         name: "Mobile product overlays",
         details:
           "Designed the UX and ML triggering for timed product shelves on mobile, cutting dismissals by 44% while keeping creators and viewers happy.",
-      },
-      {
-        name: "Evaluation design",
-        details:
-          "Redesigned ground-truth evaluations to combine what's said and what's shown in a video, so models are judged the way people actually watch.",
       },
     ],
     press: [
@@ -149,7 +145,7 @@ export const ROLES: Role[] = [
     summary:
       "Turned spreadsheet grids into structured data, and laid the groundwork for automated workflows in Sheets.",
     highlights: [
-      "Co-led the vision for Tables in Google Sheets, shifting billions of users from loose cells to structured objects.",
+      "Co-led the vision for Tables in Google Sheets, shifting Sheets from loose cells to structured objects.",
       "Led strategy and launch of Conditional Notifications — the pattern Workspace builds automated workflows on.",
       "Worked with a 15+ engineer team on the building blocks and controls behind Tables.",
     ],
@@ -190,41 +186,52 @@ export const ROLES: Role[] = [
     ],
     press: [
       {
-        title: "Maps: discover places through photos",
-        url: "https://blog.gaganghotra.com/seo/google-maps-discover-through-photos-new-feature/",
-      },
-      {
         title: "TechCrunch: Street View turns 15",
         url: "https://techcrunch.com/2022/05/24/google-maps-street-view-celebrates-15-years-with-historical-imagery-on-mobile-new-camera-and-more/",
       },
     ],
   },
   {
+    id: "furman-center",
+    city: "nyc",
+    org: "NYU Furman Center",
+    team: "Housing data research",
+    title: "Data Researcher",
+    period: "2021",
+    summary: "Data work alongside my NYU master's, before joining Google full-time.",
+    highlights: [
+      "Automated housing-data pipelines for the State of New York City's Housing & Neighborhoods report (20% faster).",
+    ],
+  },
+  {
     id: "engineering",
     city: "cordoba",
-    org: "Globant · Intel · NYU Furman Center",
-    team: "Engineering & research",
-    title: "Tech Lead, Software Engineer, Data Researcher",
-    period: "2016 – 2021",
-    summary: "Where I learned to build: from IoT dashboards to ticketing for Disney Parks to housing data in New York.",
+    org: "Globant · Intel",
+    team: "Software engineering",
+    title: "Tech Lead, Software Developer Intern",
+    period: "2016 – 2019",
+    summary: "Where I learned to build: from IoT dashboards to ticketing for Disney Parks.",
     highlights: [
       "Globant for Disney Parks (2018–2019): Technical Lead for 6 developers shipping Java/Spring ticketing cart services.",
-      "Intel McAfee (2016–2017): built an Angular/Node.js IoT monitoring platform adopted by 5+ engineering teams.",
-      "NYU Furman Center (2021): automated housing-data pipelines for the State of New York City's Housing & Neighborhoods report (20% faster).",
+      "Intel McAfee (2016–2017): built an Angular/Node.js IoT monitoring platform used by 5+ teams.",
     ],
   },
 ];
 
-export const EDUCATION = [
+export const EDUCATION: { school: string; degree: string; detail?: string }[] = [
   {
     school: "New York University",
     degree: "MS in Management of Technology and Innovation",
-    detail: "Fulbright Scholar · 3.9 GPA · Oxford ML: GenAI & Representation Learning",
+    detail: "Fulbright Scholar · 3.9 GPA",
   },
   {
     school: "Universidad Tecnológica Nacional (Córdoba, Argentina)",
     degree: "BS in Systems Engineering",
     detail: "9.22/10 GPA · Bicentennial Scholarship for top engineering GPAs",
+  },
+  {
+    school: "Oxford ML",
+    degree: "GenAI & Representation Learning",
   },
 ];
 
@@ -241,7 +248,9 @@ export const AWARDS = [
 ];
 
 export const COMMUNITY = [
-  "Girls Who Code — lead instructor and mentor teaching software fundamentals to women (2018 – present).",
-  "Google APM interviewer and mentor; coordinated the Zurich APM interns (2024).",
+  "Girls Who Code — lead instructor and mentor teaching software fundamentals to high school girls (2018 – present).",
+  "Google: PM interviewer; APM buddy and intern mentor; diversity and inclusion initiatives for the APM program; women PM site lead in Zurich; coordinated the Zurich APM interns (2024).",
+  "NYU — mentor for Management of Technology capstone projects.",
+  "UTN Córdoba — jury member for the Systems Engineering final projects (2025).",
   "NYU Design for America — led 4 social-impact product teams.",
 ];

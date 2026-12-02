@@ -1,4 +1,6 @@
 // Talks, interviews and panels. Newest first; add new ones at the top.
+// Only `featured` items are shown on the home page ("Talks"); the rest are kept
+// here for the record.
 
 export type MediaItem = {
   title: string;
@@ -8,6 +10,7 @@ export type MediaItem = {
   description: string;
   tags: string[];
   lang: "es" | "en";
+  featured?: boolean;
 };
 
 export const MEDIA: MediaItem[] = [
@@ -37,6 +40,7 @@ export const MEDIA: MediaItem[] = [
     description: "Panel discussion about product and strategy roles at Google.",
     tags: ["Google", "Career"],
     lang: "en",
+    featured: true,
   },
   {
     title: "Product Manager Interview",
@@ -46,6 +50,7 @@ export const MEDIA: MediaItem[] = [
     description: "In-depth interview about the PM craft and breaking into tech.",
     tags: ["PM", "Interview"],
     lang: "en",
+    featured: true,
   },
   {
     title: "Taller de Proyectos Personales",
@@ -57,3 +62,5 @@ export const MEDIA: MediaItem[] = [
     lang: "es",
   },
 ];
+
+export const FEATURED_MEDIA = MEDIA.filter((m) => m.featured);

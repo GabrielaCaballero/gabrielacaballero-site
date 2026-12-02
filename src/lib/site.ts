@@ -7,10 +7,10 @@ export const SITE_URL = "https://gabrielacaballero.com";
 export const SITE_NAME = "Gabriela Caballero";
 export const JOB_TITLE = "Technical AI Product Manager";
 
-// One-line positioning, distilled from Gabriela's Ikigai: research and
-// synthesis + explaining technical things + AI that works for everyone.
+// One-line positioning: AI products where correctness matters — retrieval,
+// multimodal understanding and evals.
 export const TAGLINE =
-  "I make AI useful and understandable — building the retrieval systems that ground it, and telling the stories that help everyone benefit from it, not just the most technical.";
+  "Education took me from Argentina to Google's AI team. Now I build the AI that has to get things right, so it can do the same for everyone.";
 
 export const SITE_DESCRIPTION =
   "Gabriela Caballero is a Technical AI Product Manager at Google in Zurich, working on the retrieval and context systems that ground Google's AI. Previously YouTube Shopping, Google Sheets and Google Maps.";

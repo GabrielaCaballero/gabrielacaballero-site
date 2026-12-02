@@ -6,7 +6,7 @@ import { CV_PATH } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Experience",
   description:
-    "Gabriela Caballero's experience at Google — AI Foundations, YouTube Shopping, Google Sheets and Google Maps — plus engineering at Globant and Intel, NYU as a Fulbright Scholar, and community work.",
+    "Gabriela Caballero's experience at Google — AI Foundations, YouTube Shopping, Google Sheets and Google Maps — plus engineering at Globant and Intel, data research at the NYU Furman Center, NYU as a Fulbright Scholar, and community work.",
   alternates: { canonical: "/experience/" },
 };
 
@@ -119,7 +119,7 @@ export default function ExperiencePage() {
             <div key={e.school} className="rounded-3xl border border-border/60 bg-card/50 p-6">
               <p className="font-mono text-xs uppercase tracking-widest text-primary">{e.school}</p>
               <h3 className="mt-1 font-bold">{e.degree}</h3>
-              <p className="mt-2 text-sm text-muted-foreground">{e.detail}</p>
+              {e.detail && <p className="mt-2 text-sm text-muted-foreground">{e.detail}</p>}
             </div>
           ))}
           {AWARDS.map((a) => (
@@ -167,28 +167,25 @@ function Postcard({ city }: { city: City }) {
   return (
     <aside
       aria-label={`Life in ${city.name}`}
-      className="relative rotate-[-0.6deg] rounded-2xl border border-dashed border-primary/40 bg-primary/5 p-5 md:p-6"
+      className="relative rotate-[-0.4deg] rounded-2xl border border-dashed border-primary/40 bg-primary/5 px-4 py-3 md:flex md:items-center md:gap-5"
     >
-      <span
-        aria-hidden
-        className="absolute right-4 top-4 flex h-12 w-10 items-center justify-center rounded-sm border-2 border-dotted border-primary/50 bg-background text-xl"
-      >
-        {city.flag}
-      </span>
-      <p className="font-mono text-xs uppercase tracking-[0.25em] text-primary">
-        Postcard from {city.name} · {city.years}
-      </p>
-      <p className="mt-2 max-w-2xl pr-12 text-sm italic text-muted-foreground">{city.personal}</p>
-      <div className="mt-4 flex gap-3 overflow-x-auto pb-1">
+      <div className="min-w-0 flex-1">
+        <p className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.2em] text-primary">
+          <span aria-hidden className="text-base">{city.flag}</span>
+          Postcard from {city.name} · {city.years}
+        </p>
+        <p className="mt-1 text-sm italic text-muted-foreground">{city.personal}</p>
+      </div>
+      <div className="mt-3 flex shrink-0 gap-2 overflow-x-auto md:mt-0">
         {city.photos.map((photo) => (
           <Image
             key={photo.src}
             src={photo.src}
             alt={photo.alt}
-            width={160}
-            height={112}
+            width={96}
+            height={64}
             loading="lazy"
-            className="h-24 w-36 shrink-0 rounded-xl border border-border object-cover md:h-28 md:w-40"
+            className="h-16 w-24 shrink-0 rounded-lg border border-border object-cover"
           />
         ))}
       </div>

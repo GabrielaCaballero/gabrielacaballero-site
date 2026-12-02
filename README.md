@@ -27,7 +27,7 @@ npm run build    # writes the static site to out/
 | Name, tagline, mission, socials, email | `src/lib/site.ts` |
 | Home page: what drives me, right now | `src/lib/about.ts` |
 | Experience by team, city postcards, education | `src/lib/experience.ts` |
-| Interviews and talks ("As seen in") | `src/lib/media.ts` |
+| Talks (home page shows `featured` only) | `src/lib/media.ts` |
 | Downloadable CV | `public/Gabriela_Caballero_CV.pdf` |
 | Summary for AI assistants | `public/llms.txt` (keep in sync) |
 | Photos | `public/photos/` (WebP, ≤1100px wide) |

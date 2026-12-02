@@ -2,8 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import LatentGame from "@/components/LatentGame";
 import Particles from "@/components/Particles";
-import { DRIVERS, NOW } from "@/lib/about";
-import { MEDIA } from "@/lib/media";
+import { BOOKSHELF, DRIVERS, NOW, RED_THREAD, STORY } from "@/lib/about";
+import { FEATURED_MEDIA } from "@/lib/media";
 import { PROJECTS } from "@/lib/projects";
 import { CV_PATH, JOB_TITLE, SOCIALS, TAGLINE } from "@/lib/site";
 
@@ -27,21 +27,19 @@ export default function AboutPage() {
               CABALLERO.
             </h1>
 
-            <div className="flex w-fit flex-wrap items-center rounded-full border border-border text-sm text-muted-foreground">
-              <span className="flex items-center gap-2 border-r border-border px-4 py-2">
-                <span aria-hidden className="text-primary">📍</span> ZURICH
-                <span className="text-xs text-muted-foreground/70">(prev. London &amp; NYC)</span>
-              </span>
-              <span className="px-4 py-2">🏠 ARGENTINA</span>
+            <div className="flex w-fit flex-wrap items-center gap-2 rounded-full border border-border px-4 py-2 text-sm text-muted-foreground">
+              <span aria-hidden className="text-primary">📍</span> ZURICH
+              <span className="text-xs text-muted-foreground/70">(prev. London &amp; NYC)</span>
             </div>
 
             <p className="max-w-xl text-xl leading-relaxed text-foreground/90">{TAGLINE}</p>
 
             <p className="max-w-xl text-muted-foreground">
-              Today I work on Context &amp; Retrieval in Google&apos;s AI Foundations. Before that I made YouTube
-              videos shoppable with multimodal AI, brought Tables to Google Sheets, and helped Google Maps understand
-              the world through photos. Engineer by training, storyteller by nature.
+              Since 2019: Google Maps in New York, Sheets in London, YouTube Shopping and now the retrieval layer
+              behind Google&apos;s AI in Zurich.
             </p>
+
+            <p className="max-w-xl font-medium text-foreground/90">{RED_THREAD}</p>
 
             <div className="flex flex-wrap items-center gap-3 pt-2">
               <Link
@@ -71,9 +69,17 @@ export default function AboutPage() {
               width={896}
               height={1152}
               priority
-              className="relative aspect-[3/4] h-auto w-full max-w-md rounded-[40px] border-2 border-border object-cover shadow-2xl grayscale transition duration-700 hover:grayscale-0"
+              className="relative aspect-[3/4] h-auto w-full max-w-md rounded-[40px] border-2 border-border object-cover shadow-2xl transition duration-700 portrait-reveal [@media(hover:hover)]:grayscale hover:grayscale-0"
             />
           </div>
+        </div>
+
+        {/* My path */}
+        <SectionTitle>My path</SectionTitle>
+        <div className="mb-24 max-w-3xl space-y-4 text-lg leading-relaxed text-muted-foreground">
+          {STORY.map((s) => (
+            <p key={s}>{s}</p>
+          ))}
         </div>
 
         {/* What drives me */}
@@ -98,7 +104,7 @@ export default function AboutPage() {
           <div>
             <h2 className="font-display text-2xl font-bold uppercase tracking-wide">Things I&apos;ve built</h2>
             <p className="mt-2 max-w-2xl text-muted-foreground">
-              {PROJECTS.slice(0, 4).map((p) => p.name).join(" · ")} — and a few AI agents that run my evenings.
+              {PROJECTS.slice(0, 3).map((p) => p.name).join(" · ")} — plus websites for small businesses.
             </p>
           </div>
           <Link
@@ -109,7 +115,7 @@ export default function AboutPage() {
           </Link>
         </div>
 
-        {/* Now + As seen in */}
+        {/* Now + Talks */}
         <div className="mb-16 grid grid-cols-1 gap-10 lg:grid-cols-5">
           <div className="lg:col-span-2">
             <SectionTitle>Right now</SectionTitle>
@@ -121,6 +127,19 @@ export default function AboutPage() {
                 </div>
               ))}
             </dl>
+
+            <h3 className="mb-4 mt-8 font-mono text-xs uppercase tracking-widest text-primary">On my shelf</h3>
+            <ul className="space-y-3">
+              {BOOKSHELF.map((b) => (
+                <li key={b.title} className="rounded-2xl border border-border/60 bg-card/30 px-5 py-4">
+                  <span className="block font-bold">
+                    {b.title} <span className="font-normal text-muted-foreground">· {b.author}</span>
+                  </span>
+                  <span className="block text-sm text-muted-foreground">{b.why}</span>
+                </li>
+              ))}
+            </ul>
+
             <a
               href={substack}
               target="_blank"
@@ -132,9 +151,9 @@ export default function AboutPage() {
           </div>
 
           <div id="media" className="scroll-mt-28 lg:col-span-3">
-            <SectionTitle>As seen in</SectionTitle>
+            <SectionTitle>Talks</SectionTitle>
             <ul className="space-y-3">
-              {MEDIA.map((m) => (
+              {FEATURED_MEDIA.map((m) => (
                 <li key={m.url}>
                   <a
                     href={m.url}
@@ -165,10 +184,7 @@ export default function AboutPage() {
 
         {/* The mini-game, now an easter egg rather than the main call to action */}
         <div className="flex flex-col items-center gap-3 border-t border-border pt-10 text-center">
-          <p className="text-sm italic text-muted-foreground">
-            Made it this far out of pure curiosity (or boredom)? Pretend you&apos;re training an ML model. You&apos;re
-            welcome. 🚀
-          </p>
+          <p className="font-mono text-xs uppercase tracking-widest text-muted-foreground">Easter egg:</p>
           <LatentGame />
         </div>
       </div>
