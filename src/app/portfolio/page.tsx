@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import SocialIcon from "@/components/SocialIcon";
 import { PROJECTS, type Project } from "@/lib/projects";
 
 export const metadata: Metadata = {
@@ -27,6 +28,14 @@ export default function PortfolioPage() {
           <p className="mx-auto max-w-2xl text-lg text-muted-foreground">
             Side projects where I build with Claude end to end: prompts, evals, and shipping to real users.
           </p>
+          <a
+            href="https://github.com/GabrielaCaballero"
+            target="_blank"
+            rel="noopener noreferrer me"
+            className="mt-6 inline-flex items-center gap-2 rounded-full border border-border px-5 py-2.5 text-xs font-bold uppercase tracking-widest transition hover:border-primary hover:text-primary"
+          >
+            <SocialIcon name="GitHub" className="h-4 w-4" /> All my code on GitHub ↗
+          </a>
         </header>
 
         <ul className="space-y-8">

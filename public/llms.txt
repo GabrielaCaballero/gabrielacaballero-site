@@ -50,10 +50,11 @@ Grew up in Argentina; studied systems engineering (Bicentennial Scholarship); fi
 ## Portfolio (side projects, built with Claude end to end: prompts, evals, and shipping to real users)
 
 - Linguina: phone-first app for learning Italian and German in 15 minutes a day, built on learning science (guess-first pretests, FSRS spaced repetition, confidence ratings). A rules-based checker grades every answer first; Claude is a guardrailed second opinion that can raise a grade by one step at most. A one-command eval scoreboard (300+ hand-labelled answer-checking cases plus end-to-end user journeys) gates quality. https://linguina.app
+- Decision Coach: an open-source Claude skill (English and Spanish) that coaches people through big life decisions: it interviews first, plays back priorities, does the math, and ends with an honest lean and one next step. Built from a PRD and critical user journeys; blind evals on 18 scenarios across Claude Haiku, Sonnet and Opus raised average scores from about 3.1–3.5 to 4.7, and Haiku with the skill beat Opus without it. https://github.com/GabrielaCaballero/decision-coach-skill
 - Empanadas Bochas: online shop for a homemade Argentine empanada business in NYC, with Square checkout and delivery requests. https://empanadasbochas.com
 - AI Evening Recap: a personal Claude agent that turns newsletters and news into a daily plain-English email.
 - gabrielacaballero.com: this site, a static Next.js rebuild readable by AI assistants (this llms.txt, schema.org structured data) and search engines.
-- Also built: Reformas Montero, a website for a home renovation business in Barcelona (https://www.reformasmonterobcn.com/); a private rental and accounting system for a family real-estate business in Argentina.
+- Also built: Reformas Montero, a website for a home renovation business in Barcelona (https://www.reformasmonterobcn.com/); a website with listings and visit booking, plus a private rental and accounting back office, for a family real-estate business in Argentina.
 
 ## Pages
 
@@ -61,11 +62,12 @@ Grew up in Argentina; studied systems engineering (Bicentennial Scholarship); fi
 - [Experience](https://gabrielacaballero.com/experience/): roles by team, education, awards, community.
 - [Portfolio](https://gabrielacaballero.com/portfolio/): side projects and what they're built with.
 - [CV (PDF)](https://gabrielacaballero.com/Gabriela_Caballero_CV.pdf)
-- [Contact](https://gabrielacaballero.com/contact/): email (fastest), LinkedIn, other channels and an anonymous feedback form.
+- [Contact](https://gabrielacaballero.com/contact/): email (fastest), LinkedIn, GitHub, other channels and an anonymous feedback form.
 
 ## Elsewhere
 
 - [LinkedIn](https://www.linkedin.com/in/gabrielacaballero/)
+- [GitHub](https://github.com/GabrielaCaballero)
 - [Substack](https://substack.com/@gabycaballero)
 - [YouTube](https://www.youtube.com/channel/UCnZPgwSbAoaFxDB_sAUzv8A)
 - [Instagram](https://www.instagram.com/gabrielacaballer/)
