@@ -6,7 +6,7 @@ import { FEEDBACK_FORM_URL, SOCIALS, type Social } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Reach Gabriela Caballero by email or LinkedIn, follow her on Substack, YouTube or Instagram, or share anonymous feedback.",
+    "Reach Gabriela Caballero by email or LinkedIn, see her code on GitHub, follow her on Substack, YouTube or Instagram, or share anonymous feedback.",
   alternates: { canonical: "/contact/" },
 };
 
@@ -15,8 +15,9 @@ const primaryTile =
 const tile =
   "min-w-[120px] rounded-2xl border border-border bg-card/40 px-6 py-5 text-center transition hover:scale-105 hover:border-primary/40";
 
-const linkedin = SOCIALS.find((s) => s.label === "LinkedIn")!;
-const others = SOCIALS.filter((s) => s !== linkedin);
+const PRIMARY = ["LinkedIn", "GitHub"];
+const primary = SOCIALS.filter((s) => PRIMARY.includes(s.label));
+const others = SOCIALS.filter((s) => !PRIMARY.includes(s.label));
 
 export default function ContactPage() {
   return (
@@ -40,9 +41,11 @@ export default function ContactPage() {
           <li>
             <CopyEmail className={primaryTile} />
           </li>
-          <li>
-            <SocialLink social={linkedin} className={primaryTile} />
-          </li>
+          {primary.map((s) => (
+            <li key={s.label}>
+              <SocialLink social={s} className={primaryTile} />
+            </li>
+          ))}
         </ul>
 
         <ul className="mb-20 mt-6 flex flex-wrap justify-center gap-3">

@@ -29,6 +29,7 @@ export type Social = { label: string; url: string };
 
 export const SOCIALS: Social[] = [
   { label: "LinkedIn", url: "https://www.linkedin.com/in/gabrielacaballero/" },
+  { label: "GitHub", url: "https://github.com/GabrielaCaballero" },
   { label: "Substack", url: "https://substack.com/@gabycaballero" },
   { label: "YouTube", url: "https://www.youtube.com/channel/UCnZPgwSbAoaFxDB_sAUzv8A" },
   { label: "Instagram", url: "https://www.instagram.com/gabrielacaballer/" },

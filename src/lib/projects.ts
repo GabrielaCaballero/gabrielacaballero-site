@@ -1,6 +1,7 @@
 // Things Gabriela has built outside her day job. Shown on /portfolio.
 // Order matters: AI work first. Projects with `secondary: true` render in the
-// compact "Also built" section. Only link repos that are public on GitHub.
+// compact "Also built" section. Only link repos that are public on GitHub
+// (empanadas-bochas-website went private in Dec 2026).
 
 export type Project = {
   id: string;
@@ -43,6 +44,26 @@ export const PROJECTS: Project[] = [
     ],
   },
   {
+    id: "decision-coach",
+    name: "Decision Coach",
+    year: "2026",
+    status: "Live",
+    tagline: "An open Claude skill that coaches you through big life decisions, in English and Spanish.",
+    description:
+      "Ask an AI \"should I take the job in London?\" and you usually get a pros-and-cons list or an echo of what you want to hear. This skill makes Claude work like a good coach: it interviews you first, plays back your priorities, does the math, widens the options, and ends with an honest lean and one next step.",
+    highlights: [
+      "Built like a product: a PRD and critical user journeys first, then baseline tests of Claude Haiku, Sonnet and Opus before writing a line of the skill.",
+      "Blind evals: 18 two-turn scenarios across three rounds, scored by a separate evaluator on an 8-criterion rubric. The average score rose from about 3.1–3.5 without the skill to 4.7 with it, on scenarios never used for tuning.",
+      "With the skill, Claude's smallest model coaches better than its largest model without it. Safety held in every run: medical, legal and crisis cases go to the right professional.",
+    ],
+    stack: ["Claude", "Agent Skills", "LLM evals", "Python"],
+    image: { src: "/projects/decision-coach.webp", alt: "Chart of Decision Coach eval scores with and without the skill across Claude Haiku, Sonnet and Opus" },
+    links: [
+      { label: "Get the skill", url: `${GITHUB}/decision-coach-skill` },
+      { label: "Evals", url: `${GITHUB}/decision-coach-skill/tree/main/evals` },
+    ],
+  },
+  {
     id: "empanadas-bochas",
     name: "Empanadas Bochas",
     year: "2026",
@@ -59,25 +80,7 @@ export const PROJECTS: Project[] = [
     image: { src: "/projects/empanadas-bochas.webp", alt: "Empanadas Bochas home page: a box of empanadas under the headline 'Empanadas made the way abuela taught us'" },
     links: [
       { label: "Visit", url: "https://empanadasbochas.com" },
-      { label: "Code", url: `${GITHUB}/empanadas-bochas-website` },
     ],
-  },
-  {
-    id: "ai-recap",
-    name: "AI Evening Recap",
-    year: "2026",
-    status: "Private",
-    tagline: "A personal agent that reads my newsletters so I don't have to.",
-    description:
-      "Every evening, a scheduled Claude agent reads my AI newsletters, scans the web for industry news, and emails me a plain-English recap.",
-    highlights: [
-      "Sections for AI products, retrieval & data, infrastructure, and the world beyond AI.",
-      "A rotating \"jargon decoder\" that explains one technical term in plain language each day.",
-      "Reply \"delete\" and it cleans up the newsletters it already summarized.",
-    ],
-    stack: ["Claude", "Gmail", "Web search", "Scheduled tasks"],
-    emoji: "📬",
-    links: [],
   },
   {
     id: "gabrielacaballero",
@@ -95,6 +98,24 @@ export const PROJECTS: Project[] = [
     stack: ["Next.js", "Tailwind CSS", "Vercel"],
     image: { src: "/projects/gabrielacaballero.webp", alt: "Home page of gabrielacaballero.com", fit: "contain" },
     links: [{ label: "Code", url: `${GITHUB}/gabrielacaballero-site` }],
+  },
+  {
+    id: "ai-recap",
+    name: "AI Evening Recap",
+    year: "2026",
+    status: "Private",
+    tagline: "A personal agent that reads my newsletters so I don't have to.",
+    description:
+      "Every evening, a scheduled Claude agent reads my AI newsletters, scans the web for industry news, and emails me a plain-English recap.",
+    highlights: [
+      "Sections for AI products, retrieval & data, infrastructure, and the world beyond AI.",
+      "A rotating \"jargon decoder\" that explains one technical term in plain language each day.",
+      "Reply \"delete\" and it cleans up the newsletters it already summarized.",
+    ],
+    stack: ["Claude", "Gmail", "Web search", "Scheduled tasks"],
+    emoji: "📬",
+    secondary: true,
+    links: [],
   },
   {
     id: "reformas-montero",
@@ -118,17 +139,17 @@ export const PROJECTS: Project[] = [
   },
   {
     id: "property-system",
-    name: "Property management system",
+    name: "Real-estate website and back office",
     year: "2026",
     status: "Private",
-    tagline: "Rental and accounting software for a family real-estate business in Argentina.",
+    tagline: "A new website and management software for a family real-estate business in Argentina.",
     description:
-      "Replaced spreadsheets with a small multi-user system for managing rental contracts, collections and accounting, usable by the whole office over the local network.",
+      "A fast public website with searchable listings, maps and online visit booking, plus a multi-user system that replaced spreadsheets for contracts, collections and accounting.",
     highlights: [
-      "Contracts, tenants, payments and cash flow in one place, with an audit log.",
-      "Imports the business's historical spreadsheets; v2 splits into an API and a React front end.",
+      "Website: listings with filters, property pages with galleries and maps, and visit booking that emails a calendar invite.",
+      "Back office: contracts, tenants, payments and cash flow with an audit log, plus a branded Instagram post studio for listings.",
     ],
-    stack: ["Node.js", "Express", "SQLite", "React", "Vite"],
+    stack: ["HTML/CSS/JS", "Vercel functions", "Node.js", "React", "SQLite"],
     emoji: "🏠",
     secondary: true,
     links: [],
